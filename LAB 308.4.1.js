@@ -20,12 +20,6 @@ for (let i = 0; i < rows.length; i++){
 
 console.log(table)
 
-
-
-
-
-
-
 //Part 3
 const arr = [
   ["ID", "Name", "Occupation", "Age"],
